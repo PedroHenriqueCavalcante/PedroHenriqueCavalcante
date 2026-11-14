@@ -8,7 +8,7 @@ constexpr const char* name       = "Pedro Henrique da Silva Cavalcante";
 constexpr const char* degree     = "Electrical Engineering @ UFCG";
 constexpr const char* role       = "Firmware R&D fellow @ LiteMe (LSD/UFCG)";
 constexpr const char* building   = "ESP32 firmware for IoT energy meters";
-constexpr const char* studying[] = { "English - B2", "French - A2" };
+constexpr const char* studying[] = { "English - B2" };
 
 }  // namespace pedro
 ```
