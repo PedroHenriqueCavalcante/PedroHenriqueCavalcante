@@ -1,36 +1,38 @@
-```cpp
-// pedro.hpp
-#pragma once
+<p align="center">
+  <img src="github-banner.png" alt="hi, I'm pedro — firmware & embedded systems" width="100%" />
+</p>
 
-namespace pedro {
+<div align="center">
 
-constexpr const char* name       = "Pedro Henrique da Silva Cavalcante";
-constexpr const char* degree     = "Electrical Engineering @ UFCG";
-constexpr const char* role       = "Firmware R&D fellow @ LiteMe (LSD/UFCG)";
-constexpr const char* building   = "ESP32 firmware for IoT energy meters";
-constexpr const char* studying[] = { "English - B2" };
+# Hi, I'm Pedro
 
-}  // namespace pedro
-```
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1500&color=2F81F7&center=true&vCenter=true&width=520&lines=%3E+firmware+dev+%C2%B7+ESP32+%C2%B7+FreeRTOS;%3E+electrical+engineering+%40+UFCG" alt="firmware dev · ESP32 · FreeRTOS" /></a>
 
-### Firmware
+</div>
 
-![C](https://img.shields.io/badge/C-1f2328?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-1f2328?style=for-the-badge&logo=cplusplus&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-1f2328?style=for-the-badge&logo=espressif&logoColor=white)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-1f2328?style=for-the-badge)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-1f2328?style=for-the-badge&logo=platformio&logoColor=white)
+## About me
 
-### Protocols & tools
+- **Studying:** Electrical Engineering @ UFCG
+- **Working on:** ESP32 firmware for IoT energy meters @ LiteMe (LSD/UFCG)
+- **Languages:** Portuguese, English (B2)
+- **Based in:** Campina Grande, PB
 
-![MQTT](https://img.shields.io/badge/MQTT-1f2328?style=for-the-badge&logo=mqtt&logoColor=white)
-![Modbus](https://img.shields.io/badge/Modbus-1f2328?style=for-the-badge)
-![RS232 · RS485](https://img.shields.io/badge/RS232%20%C2%B7%20RS485-1f2328?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-1f2328?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-1f2328?style=for-the-badge&logo=linux&logoColor=white)
+## Tech
 
-### Contact
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,raspberrypi,linux,git,vscode&theme=dark" alt="C, C++, Python, Arduino, Raspberry Pi, Linux, Git, VS Code" />
+  </a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1f2328?style=for-the-badge)](https://www.linkedin.com/in/pedro-henrique-cavalcante)
-[![Lattes](https://img.shields.io/badge/Lattes-1f2328?style=for-the-badge)](https://lattes.cnpq.br/4244204268118451)
-[![Email](https://img.shields.io/badge/Email-1f2328?style=for-the-badge)](mailto:contato@pedrohenriquecavalcante.com)
+<p align="center">
+  <code>ESP32</code> · <code>FreeRTOS</code> · <code>PlatformIO</code> · <code>MQTT</code> · <code>Modbus</code> · <code>RS-232/485</code>
+</p>
+
+## Contact
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/pedro-henrique-cavalcante"><img src="https://img.shields.io/badge/LinkedIn-21262D?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://lattes.cnpq.br/4244204268118451"><img src="https://img.shields.io/badge/Lattes-21262D?style=for-the-badge" alt="Lattes" /></a>
+  <a href="mailto:contato@pedrohenriquecavalcante.com"><img src="https://img.shields.io/badge/Email-21262D?style=for-the-badge" alt="Email" /></a>
+</p>
