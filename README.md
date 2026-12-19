@@ -14,7 +14,6 @@
 
 - **Studying:** Electrical Engineering @ UFCG
 - **Working on:** ESP32 firmware for IoT energy meters @ LiteMe (LSD/UFCG)
-- **Languages:** Portuguese, English (B2)
 - **Based in:** Campina Grande, PB
 
 ## Tech
